@@ -1,8 +1,7 @@
-# Seamark Diver
+# Циферблати для Amazfit
 
-Циферблат для годинників Amazfit:
-
-- `seamark-active2-round.zpk`: Active 2 (Round), 466×466
-- `seamark-bip6.zpk`: Bip 6, 390×450
+- `seamark-active2-round.zpk`: Seamark Diver для Active 2 (Round), 466×466
+- `seamark-bip6.zpk`: Seamark Diver для Bip 6, 390×450
+- `redhour-bip6.zpk`: Red Hour для Bip 6, 390×450
 
 Встановлення: Zepp → режим розробника → сканувати QR-код.
